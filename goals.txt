@@ -1,0 +1,24 @@
+keywords 
+1. fun its how you do a function and all you do all loops 
+2. all vars are global
+3. print and \n for new line
+4. read reads the last line 
+5. math is int - + / * only  
+if 
+
+
+num1 = 1 
+num2 = 2
+
+fun loop. num1 < num2            --   loop is just the name of the loop, it could be bob too.
+    num1 = num1 + 1
+    print "Booger is the Man!"
+
+loop. -- runs the function
+
+
+
+fun inf-loop. num < num -- again just a name not a loop type but acting as one
+    print "Hello" -- infinite loop no incrmention
+
+inf-loop.
